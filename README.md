@@ -97,9 +97,8 @@ The final `X` is padding. The attack works only because n is small: trial divisi
 
 - Kenneth H. Rosen, *Discrete Mathematics and Its Applications*, §4.1–4.4 and §4.6
 - Course lecture slides on number theory
-- (Add any other source you used here.)
 
 ## Authors
 
 - Amna Khalid ([@Amnakhalid-hub](https://github.com/Amnakhalid-hub))
-- Maha Khan
+- Maha Khan (https://github.com/Maha-Khan567)
